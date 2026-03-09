@@ -1,6 +1,6 @@
-# @builderhub/mcp-facebook
+# @m8lab/mcp-facebook
 
-[![npm version](https://img.shields.io/npm/v/@builderhub/mcp-facebook.svg)](https://www.npmjs.com/package/@builderhub/mcp-facebook)
+[![npm version](https://img.shields.io/npm/v/@m8lab/mcp-facebook.svg)](https://www.npmjs.com/package/@m8lab/mcp-facebook)
 [![CI](https://github.com/lmtNoLimit/mcp-facebook/actions/workflows/ci.yml/badge.svg)](https://github.com/lmtNoLimit/mcp-facebook/actions/workflows/ci.yml)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
 
@@ -22,7 +22,7 @@ Add to your project's `.mcp.json`:
   "mcpServers": {
     "facebook": {
       "command": "npx",
-      "args": ["-y", "@builderhub/mcp-facebook"],
+      "args": ["-y", "@m8lab/mcp-facebook"],
       "env": {
         "FACEBOOK_PAGE_ID": "your_page_id",
         "FACEBOOK_PAGE_ACCESS_TOKEN": "your_page_access_token"
@@ -41,7 +41,7 @@ Add to `~/Library/Application Support/Claude/claude_desktop_config.json` (macOS)
   "mcpServers": {
     "facebook": {
       "command": "npx",
-      "args": ["-y", "@builderhub/mcp-facebook"],
+      "args": ["-y", "@m8lab/mcp-facebook"],
       "env": {
         "FACEBOOK_PAGE_ID": "your_page_id",
         "FACEBOOK_PAGE_ACCESS_TOKEN": "your_page_access_token"

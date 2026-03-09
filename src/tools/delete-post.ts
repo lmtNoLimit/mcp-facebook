@@ -18,10 +18,8 @@ const register = (server: McpServer, client: FacebookClient) => {
     },
     async (args) =>
       wrapToolHandler(async () => {
-        const { pageAccessToken } = client.config;
         const result = await client.request(`/${args.post_id}`, {
           method: "DELETE",
-          body: JSON.stringify({ access_token: pageAccessToken }),
         });
 
         return {

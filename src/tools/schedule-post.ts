@@ -56,12 +56,11 @@ const register = (server: McpServer, client: FacebookClient) => {
           scheduledDate.getTime() / 1000,
         ).toString();
 
-        const { pageId, pageAccessToken } = client.config;
+        const { pageId } = client.config;
         const body: Record<string, string> = {
           message: args.message,
           published: "false",
           scheduled_publish_time: scheduledPublishTime,
-          access_token: pageAccessToken,
         };
         if (args.link) body.link = args.link;
 

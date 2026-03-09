@@ -24,9 +24,7 @@ const createClient = () => {
     options: RequestInit = {},
   ): Promise<GraphApiResponse<T>> => {
     const url = new URL(`${BASE_URL}${endpoint}`);
-    if (!options.method || options.method === "GET") {
-      url.searchParams.set("access_token", config.pageAccessToken);
-    }
+    url.searchParams.set("access_token", config.pageAccessToken);
     const response = await fetch(url.toString(), {
       ...options,
       headers: {

@@ -19,12 +19,10 @@ const register = (server: McpServer, client: FacebookClient) => {
     },
     async (args) =>
       wrapToolHandler(async () => {
-        const { pageAccessToken } = client.config;
         const result = await client.request(`/${args.comment_id}`, {
           method: "POST",
           body: JSON.stringify({
             is_hidden: args.hide,
-            access_token: pageAccessToken,
           }),
         });
 

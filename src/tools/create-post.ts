@@ -23,10 +23,9 @@ const register = (server: McpServer, client: FacebookClient) => {
     },
     async (args) =>
       wrapToolHandler(async () => {
-        const { pageId, pageAccessToken } = client.config;
+        const { pageId } = client.config;
         const body: Record<string, string> = {
           message: args.message,
-          access_token: pageAccessToken,
         };
         if (args.link) body.link = args.link;
         if (args.picture) body.picture = args.picture;
